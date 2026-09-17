@@ -40,3 +40,14 @@ the serving and conversion scripts) is released under the same licence for consi
 
 "PlayStation" and "PS1" are trademarks of Sony Interactive Entertainment. This project is
 neither affiliated with, nor endorsed by, Sony.
+
+## Our original code — also under MIT
+
+The repository as a whole is distributed under **GPL-3.0**, because it bundles the emulator
+components listed above (GPL, and — where noted — non-commercial cores). Separately, the
+**original code we wrote for this project** (the page interface, service worker, build
+scripts and docs) is **also offered by its author under the MIT License** — see
+[`LICENSE.MIT`](LICENSE.MIT). You may take those original files and do whatever you want with
+them under MIT. This does not relicense the third-party emulator components, nor any
+single-file build in which they are embedded; those keep their own licenses and the combined
+distribution stays GPL-3.0.
